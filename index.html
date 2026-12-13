@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avengers: Doomsday | Official Universe Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo-link" aria-label="Avengers Doomsday Home">
+        <img src="images/download (4).jpg" alt="Avengers Logo" class="nav-logo" />
+        <span class="brand-title">AVENGERS <span class="gold-text">DOOMSDAY</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#characters" class="nav-link">Characters</a></li>
+          <li><a href="#movies" class="nav-link">Movies</a></li>
+          <li><a href="#universe" class="nav-link">Universe</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+        <a href="#countdown" class="btn btn-gold nav-cta-mobile">EXPLORE NOW</a>
+      </nav>
+
+      <a href="#countdown" class="btn btn-gold nav-cta-desktop">EXPLORE NOW</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="hero-kicker">MARVEL STUDIOS PRESENTS</p>
+        <h1 class="hero-title">THE <span class="green-glow">DOOMSDAY</span> IS <span class="gold-text">COMING</span></h1>
+        <p class="hero-subtitle">
+          The fate of the universe is approaching. Heroes will rise, legends will fall, and one powerful force will change everything.
+        </p>
+        <div class="hero-actions">
+          <a href="#universe" class="btn btn-green">EXPLORE THE UNIVERSE</a>
+          <a href="#countdown" class="btn btn-outline">VIEW COUNTDOWN</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LIVE COUNTDOWN TIMER ================= -->
+    <section class="countdown-section" id="countdown">
+      <div class="container">
+        <h2 class="section-heading">TIME UNTIL <span class="green-glow">DOOMSDAY</span></h2>
+        <p class="section-subtext">DECEMBER 17, 2026 &bull; IN THEATERS WORLDWIDE</p>
+
+        <div class="timer-grid" id="timer-display">
+          <div class="timer-box">
+            <span class="timer-number" id="days">00</span>
+            <span class="timer-label">Days</span>
+          </div>
+          <div class="timer-box">
+            <span class="timer-number" id="hours">00</span>
+            <span class="timer-label">Hours</span>
+          </div>
+          <div class="timer-box">
+            <span class="timer-number" id="minutes">00</span>
+            <span class="timer-label">Minutes</span>
+          </div>
+          <div class="timer-box">
+            <span class="timer-number" id="seconds">00</span>
+            <span class="timer-label">Seconds</span>
+          </div>
+        </div>
+
+        <div class="doomsday-arrived hidden" id="arrived-message">
+          <h3>DOOMSDAY HAS ARRIVED</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CHARACTERS SECTION ================= -->
+    <section class="section dark-section" id="characters">
+      <div class="container">
+        <h2 class="section-heading">KEY <span class="gold-text">FIGURES</span></h2>
+        <p class="section-subtext">Allies and adversaries standing at the edge of incursion.</p>
+
+        <div class="cards-grid">
+          <article class="card doom-border">
+            <div class="card-badge green-badge">SOVEREIGN OF LATVERIA</div>
+            <h3>Doctor Doom</h3>
+            <p>Victor von Doom wields unmatched mastery over both dark sorcery and hyper-advanced armor to reshape reality under his absolute rule.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-badge gold-badge">EARTH'S MIGHTIEST</div>
+            <h3>The New Avengers</h3>
+            <p>A fractured coalition of Earth's surviving defenders forced to reunite against a multiversal threat beyond any prior war.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-badge gold-badge">FIRST FAMILY</div>
+            <h3>Fantastic Four</h3>
+            <p>Explorers from across the dimensional divide who carry crucial knowledge of Doctor Doom's origins and multiversal ambition.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MOVIES SECTION ================= -->
+    <section class="section darker-section" id="movies">
+      <div class="container">
+        <h2 class="section-heading">THE <span class="green-glow">MULTIVERSE</span> SAGA</h2>
+        <p class="section-subtext">Chapters leading directly into the collision of worlds.</p>
+
+        <div class="movies-grid">
+          <div class="movie-card">
+            <span class="movie-year">CHAPTER I</span>
+            <h3>The First Steps</h3>
+            <p>A retro-futuristic world confronts cosmic extinction, setting off the chain reaction that awakens Victor von Doom.</p>
+          </div>
+          <div class="movie-card featured-movie">
+            <span class="movie-year gold-text">DECEMBER 17, 2026</span>
+            <h3>Avengers: Doomsday</h3>
+            <p>Realities collide as Doctor Doom initiates his grand design, forcing heroes across timelines into a desperate battle for survival.</p>
+          </div>
+          <div class="movie-card">
+            <span class="movie-year">THE FINALE</span>
+            <h3>Secret Wars</h3>
+            <p>From the ashes of shattered universes rises Battleworld, where only one vision of existence can endure.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= UNIVERSE SECTION ================= -->
+    <section class="section dark-section" id="universe">
+      <div class="container universe-layout">
+        <div class="universe-text">
+          <h2 class="section-heading align-left">THE <span class="gold-text">UNIVERSE</span> AT STAKE</h2>
+          <p>
+            Incursions are accelerating across the Sacred Timeline. As barriers between realities dissolve, Doctor Doom steps forward not as a conqueror seeking destruction, but as a ruler determined to impose order through iron will.
+          </p>
+          <ul class="universe-list">
+            <li><span class="gold-text">&#10022;</span> Multiversal Incursion Zones</li>
+            <li><span class="gold-text">&#10022;</span> Citadel of Castle Doom</li>
+            <li><span class="gold-text">&#10022;</span> Mystic &amp; Technological Convergence</li>
+          </ul>
+        </div>
+        <div class="universe-panel">
+          <div class="panel-inner">
+            <span class="panel-code">STATUS // CRITICAL</span>
+            <h3>INCURSION ALERT</h3>
+            <p>Timeline stability dropping across Earth-616 and adjacent branches. Assemble protocol active.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="section darker-section" id="about">
+      <div class="container about-box">
+        <h2 class="section-heading">ABOUT <span class="green-glow">THE EVENT</span></h2>
+        <p>
+          <em>Avengers: Doomsday</em> marks the monumental convergence of heroes across the Marvel Cinematic Universe as they confront their greatest intellectual and tactical adversary. Designed as a cinematic tribute to the upcoming theatrical event, this portal tracks every second until the curtain rises on December 17, 2026.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo-link">
+          <img src="images/download (4).jpg" alt="Avengers Logo" class="footer-logo" />
+          <span class="brand-title">AVENGERS <span class="gold-text">DOOMSDAY</span></span>
+        </a>
+        <p class="footer-tagline">One ruler. One fate. Every universe.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>QUICK NAVIGATION</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#characters">Characters</a></li>
+          <li><a href="#movies">Movies</a></li>
+          <li><a href="#universe">Universe</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>FOLLOW THE SAGA</h4>
+        <div class="social-icons">
+          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a>
+          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Avengers: Doomsday Fan Portal. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ================= JAVASCRIPT (NAVIGATION & COUNTDOWN) ================= -->
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.getElementById("nav-menu");
+    const navLinks = document.querySelectorAll(".nav-link, .nav-cta-mobile");
+
+    hamburger.addEventListener("click", () => {
+      const isOpen = navMenu.classList.toggle("active");
+      hamburger.classList.toggle("active");
+      hamburger.setAttribute("aria-expanded", isOpen);
+    });
+
+    navLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        navMenu.classList.remove("active");
+        hamburger.classList.remove("active");
+        hamburger.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const targetDate = new Date("December 17, 2026 00:00:00").getTime();
+
+    const daysEl = document.getElementById("days");
+    const hoursEl = document.getElementById("hours");
+    const minutesEl = document.getElementById("minutes");
+    const secondsEl = document.getElementById("seconds");
+    const timerDisplay = document.getElementById("timer-display");
+    const arrivedMessage = document.getElementById("arrived-message");
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = targetDate - now;
+
+      if (distance <= 0) {
+        clearInterval(countdownInterval);
+        timerDisplay.classList.add("hidden");
+        arrivedMessage.classList.remove("hidden");
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      daysEl.textContent = String(days).padStart(2, "0");
+      hoursEl.textContent = String(hours).padStart(2, "0");
+      minutesEl.textContent = String(minutes).padStart(2, "0");
+      secondsEl.textContent = String(seconds).padStart(2, "0");
+    }
+
+    updateCountdown();
+    const countdownInterval = setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
